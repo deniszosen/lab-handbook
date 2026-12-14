@@ -2,7 +2,7 @@
 
 How the Zosen Lab works: who does what, how we work together, how we mentor, how we handle data and credit, how we keep each other safe, and what to do when something goes wrong. The lab's website is https://zosenlab.org.
 
-Version 0.2, October 2026. This is a draft. The first lab members revise it before version 1.0.
+Version 0.3, December 2026. This is a draft. The first lab members revise it before version 1.0.
 
 I wrote this draft alone, before anyone joined the lab, so it carries my assumptions. The first members will tell me which ones are wrong. Denis Zosen
 

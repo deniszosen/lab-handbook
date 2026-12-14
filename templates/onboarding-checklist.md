@@ -10,6 +10,8 @@ Buddy:
 
 - [ ] Welcome note sent with start time, who will meet them, and what to bring
 - [ ] Contract, institutional registration and access card arranged
+- [ ] Host's building induction and the mandatory safety courses for the role booked, and taken before day one where possible
+- [ ] Lab access requested from the host's access coordinator, naming the rooms and the hours needed
 - [ ] Workspace, computer and accounts ready
 - [ ] Buddy assigned and told
 - [ ] Added to the calendar, lab channels and mailing lists
@@ -20,6 +22,7 @@ Buddy:
 
 - [ ] Met the group
 - [ ] Toured the lab, including exits, extinguishers, eyewash, shower and first aid
+- [ ] Shown the nearest defibrillator, the alarm panel, and the waste rooms for the building
 - [ ] Accounts and password manager set up with two-factor authentication
 - [ ] Told where to find the handbook and which chapters to read first
 
@@ -35,7 +38,8 @@ Buddy:
 ## First month
 
 - [ ] Read chapters 6 to 9
-- [ ] Required training completed and recorded
+- [ ] Required training completed and recorded, including the building's local training for its waste rooms
+- [ ] Recorded as an approved user for each instrument they will run
 - [ ] Cell culture sign-off completed before culturing independently
 - [ ] Liquid nitrogen and biosafety training completed, if they will work with cells
 - [ ] Consent and approvals for any human lines they will use filed in the project folder

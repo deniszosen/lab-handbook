@@ -8,13 +8,15 @@ Before your first day, the lab head sends you a welcome note with your start tim
 
 On your first day you meet the group, tour the lab and its emergency equipment, and get your accounts working.
 
+If the host runs an induction for the building, it is mandatory and separate from ours. Take it before your first day where you can, together with the safety courses your role requires: in a shared building, access usually waits on both.
+
 In your first week you read the chapters listed in [chapter 1](01-about-the-lab.md), complete the safety induction, meet the lab head for a first one-to-one, and fill in the [expectations agreement](../templates/expectations-agreement.md).
 
 In your first month you start your first project plan, complete required training (including cell culture sign-off before you culture cells on your own), meet the people you will work with most, and give the lab head your first round of feedback on the onboarding itself. You also read this handbook critically and suggest changes.
 
 At three months you review progress and the expectations agreement with the lab head, and adjust both.
 
-Exchange and Erasmus+ students and visiting researchers also bring the agreement from their home institution before day one. The lab head confirms the dates and the deliverables with them in writing.
+Exchange and Erasmus+ students and visiting researchers also bring the agreement from their home institution before day one. The lab head confirms the dates and the deliverables with them in writing. They take the host's building induction and safety courses as well, and their access is requested as soon as the dates are fixed, because it is the slowest part of the arrangement.
 
 ## Leaving
 

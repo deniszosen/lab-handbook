@@ -2,6 +2,17 @@
 
 Policy changes are listed here with the date they took effect. Typo and link fixes are not listed.
 
+## 0.3.0, 14 December 2026
+
+Working in a shared research building.
+
+- Chapter 12: risk assessments say what to do when something goes wrong, not only how to prevent it. The host's safety training has to be recorded, because access depends on it. Check the building's hours before planning late work. Learn the building's fire and gas alarm states. The institution's own alarm centre number sits with 110, 112 and 113. Do not assume the building has a first aid group: everyone takes first aid and defibrillator training, and finds the nearest defibrillator and stretcher cabinet on day one.
+- Chapter 13: lab access is granted by the host's access coordinator and does not arrive with the card. Instruments in shared buildings need you to be a recorded approved user. The building's waste rules and its local training for the waste rooms apply on top of ours. Visitors may need their own registration, training and access before they can enter lab areas at all.
+- Chapter 14: the host's building induction is mandatory and separate from ours, and visiting researchers take it too. Their access is requested as soon as the dates are fixed.
+- Onboarding checklist: building induction and mandatory safety courses before day one, access requested from the coordinator, defibrillator and waste rooms on the first-day tour, approved-user status per instrument, local waste-room training.
+
+The building-specific detail behind these changes is not in this repository. Chapter 15 keeps it that way: room numbers, access layouts and delivery codes stay in the lab's private space.
+
 ## 0.2.1, 11 November 2026
 
 AI use.
